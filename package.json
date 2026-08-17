@@ -1,0 +1,23 @@
+{
+  "name": "soundpulse-music-player-mobile",
+  "version": "1.0.0",
+  "description": "Ứng dụng nghe nhạc local dành riêng cho điện thoại Mobile với Capacitor, Equalizer và Visualizer",
+  "scripts": {
+    "build:mobile": "node build-mobile.js && npx cap sync",
+    "sync": "npx cap sync"
+  },
+  "keywords": [
+    "music-player",
+    "capacitor",
+    "android",
+    "pwa",
+    "mobile-app"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/core": "^8.5.0"
+  }
+}
